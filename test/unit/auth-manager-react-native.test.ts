@@ -103,6 +103,14 @@ describe('AuthManager React Native 지원', () => {
       expect(result.message).toContain('네이티브 OAuth 로그인이 시작되었습니다');
     });
 
+    it('startNativeOAuth()가 네이버로도 성공적으로 동작해야 한다', async () => {
+      const result = await authManager.startNativeOAuth('naver');
+      
+      expect(result.success).toBe(true);
+      expect(result.data).toBe(true);
+      expect(result.message).toContain('네이티브 OAuth 로그인이 시작되었습니다');
+    });
+
     it('getCurrentSession()이 세션 정보를 반환해야 한다', async () => {
       // 먼저 로그인
       await authManager.startNativeOAuth('google');

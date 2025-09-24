@@ -15,7 +15,7 @@ export type AuthStatus =
 /**
  * OAuth 제공자 타입
  */
-export type OAuthProvider = "google" | "kakao";
+export type OAuthProvider = "google" | "kakao" | "naver";
 
 /**
  * 세션 정보 (네이티브에서 관리하는 최소한의 정보)
